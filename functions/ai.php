@@ -41,6 +41,8 @@ function aiProviderKinds() {
             'keys_url' => 'https://console.groq.com/keys', 'example' => 'llama-3.3-70b-versatile'],
         'openrouter' => ['name' => 'OpenRouter', 'url' => 'https://openrouter.ai/api/v1/chat/completions', 'key' => true, 'auth' => 'bearer', 'models' => 'openai', 'local' => false,
             'keys_url' => 'https://openrouter.ai/keys', 'example' => 'openai/gpt-5-mini'],
+        'aimlapi' => ['name' => 'AI/ML API', 'url' => 'https://api.aimlapi.com/v1/chat/completions', 'key' => true, 'auth' => 'bearer', 'models' => 'openai', 'local' => false,
+            'keys_url' => 'https://aimlapi.com/app/keys', 'example' => 'openai/gpt-5-mini'],
         'ollama' => ['name' => 'Ollama', 'url' => 'http://localhost:11434/v1/chat/completions', 'key' => false, 'auth' => 'bearer', 'models' => 'openai', 'local' => true,
             'keys_url' => '', 'example' => 'llama3.1'],
         'lmstudio' => ['name' => 'LM Studio', 'url' => 'http://localhost:1234/v1/chat/completions', 'key' => false, 'auth' => 'bearer', 'models' => 'openai', 'local' => true,
